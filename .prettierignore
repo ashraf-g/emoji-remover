@@ -1,0 +1,4 @@
+node_modules/
+coverage/
+examples/sample-input.txt
+examples/sample-output.txt

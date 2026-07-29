@@ -1,0 +1,10 @@
+tests/
+examples/
+coverage/
+.github/
+.vscode/
+*.test.js
+eslint.config.js
+.prettierrc
+.prettierignore
+.editorconfig
