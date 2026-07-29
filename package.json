@@ -1,5 +1,5 @@
 {
-  "name": "emoji-remover",
+  "name": "emoji-remover-js",
   "version": "1.0.0",
   "description": "Fast, lightweight, and Unicode-aware toolkit to remove, detect, extract, replace, and clean emojis in JavaScript and Node.js applications.",
   "type": "module",
